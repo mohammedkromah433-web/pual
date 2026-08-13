@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bellmy IT Solutions - Categories</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Your Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/231886648914" 
+   class="whatsapp-float" 
+   target="_blank" 
+   rel="noopener noreferrer"
+   title="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+</a>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="Logo Bellmy.png" alt="Bellmy Logo" width="50" height="50" class="me-2">
+                <span class="fw-bold fs-2 text-primary">BELLMY</span>
+            </a>
+
+            <button class="navbar-toggler border-0 shadow-none" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item me-3">
+                        <a class="nav-link text-dark fw-semibold" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item me-3">
+                        <a class="nav-link text-dark fw-semibold" href="Job.html">Jobs</a>
+                    </li>
+                    <li class="nav-item me-3">
+                        <a class="nav-link text-dark fw-semibold" href="Categories.html">Categories</a>
+                    </li>
+                    <li class="nav-item me-3">
+                        <a class="nav-link text-dark fw-semibold" href="Contact_us.html">Contact</a>
+                    </li>
+                    <li class="nav-item me-3">
+                        <a class="nav-link text-dark fw-semibold" href="about_bellmy.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fs-4 text-primary" href="#">
+                            <i class="bi bi-bell"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Categories Page Header -->
+    <section class="bg-primary text-white py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="fw-bold display-5">Job Categories</h1>
+                    <p class="lead mb-0">
+                        Explore thousands of opportunities across different industries and find the perfect career path.
+                    </p>
+                </div>
+                <div class="col-lg-4 text-center mt-4 mt-lg-0">
+                    <div class="bg-white rounded-circle d-inline-flex justify-content-center align-items-center shadow"
+                         style="width:100px; height:100px;">
+                        <i class="bi bi-grid-fill text-primary fs-1"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Categories Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-4">
+                        <h2 class="fw-bold">Search Categories</h2>
+                        <p class="text-muted">
+                            Find job categories that match your skills and interests.
+                        </p>
+                    </div>
+
+                    <div class="input-group input-group-lg shadow-sm">
+                        <span class="input-group-text bg-white border-end-0">
+                            <i class="bi bi-search text-primary"></i>
+                        </span>
+
+                        <input type="text"
+                               id="categorySearch"
+                               class="form-control border-start-0"
+                               placeholder="Search categories (e.g. IT, Healthcare, Engineering)"
+                               autocomplete="off">
+
+                        <button class="btn btn-primary px-4" id="searchBtn">
+                            Search
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Categories Section -->
+    <section class="popular-categories py-5">
+        <div class="container">
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="fw-bold">Popular Categories</h3>
+                <a href="#" class="text-decoration-none fw-semibold text-primary">See All</a>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-3 col-md-6 col-6 category-item" data-search="software development it coding programming">
+                    <div class="category-card">
+                        <div class="icon engineering">
+                            <i class="bi bi-code-slash"></i>
+                        </div>
+                        <h5>Software Development</h5>
+                        <p>245 Jobs Available</p>
+                    </div>
+                </div>
+
+
+
+
+<div class="col-lg-3 col-md-6 col-6 category-item" data-search="cleaning house help domestic maid cleaner">
+    <div class="category-card">
+        <div class="icon engineering">
+            <i class="bi bi-house-heart-fill"></i>
+        </div>
+        <h5>Cleaning / House Help</h5>
+        <p>245 Jobs Available</p>
+    </div>
+</div>
+
+
+
+                <div class="col-lg-3 col-md-6 col-6 category-item" data-search="healthcare medical nurse doctor health">
+                    <div class="category-card">
+                        <div class="icon healthcare">
+                            <i class="bi bi-heart-pulse-fill"></i>
+                        </div>
+                        <h5>Healthcare</h5>
+                        <p>180 Jobs Available</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-6 category-item" data-search="marketing sales advertising digital">
+                    <div class="category-card">
+                        <div class="icon marketing">
+                            <i class="bi bi-megaphone-fill"></i>
+                        </div>
+                        <h5>Marketing</h5>
+                        <p>132 Jobs Available</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-6 category-item" data-search="finance banking accounting money">
+                    <div class="category-card">
+                        <div class="icon finance">
+                            <i class="bi bi-cash-stack"></i>
+                        </div>
+                        <h5>Finance</h5>
+                        <p>95 Jobs Available</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Browse by Industry -->
+    <section class="browse-industry py-5">
+        <div class="container">
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="fw-bold">Browse by Industry</h3>
+                <a href="#" class="text-decoration-none fw-semibold text-primary">See All</a>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-3 col-md-4 col-6 category-item" data-search="it software technology coding">
+                    <div class="industry-card">
+                        <div class="industry-icon bg-primary">
+                            <i class="bi bi-laptop"></i>
+                        </div>
+                        <h6>IT & Software</h6>
+                        <small>1,250 Jobs</small>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 category-item" data-search="healthcare medical nurse doctor">
+                    <div class="industry-card">
+                        <div class="industry-icon bg-danger">
+                            <i class="bi bi-heart-pulse-fill"></i>
+                        </div>
+                        <h6>Healthcare</h6>
+                        <small>980 Jobs</small>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 category-item" data-search="banking finance bank money">
+                    <div class="industry-card">
+                        <div class="industry-icon bg-success">
+                            <i class="bi bi-bank"></i>
+                        </div>
+                        <h6>Banking</h6>
+                        <small>645 Jobs</small>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 category-item" data-search="education teaching school teacher">
+                    <div class="industry-card">
+                        <div class="industry-icon bg-warning">
+                            <i class="bi bi-book-half"></i>
+                        </div>
+                        <h6>Education</h6>
+                        <small>430 Jobs</small>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 category-item" data-search="construction building civil">
+                    <div class="industry-card">
+                        <div class="industry-icon bg-secondary">
+                            <i class="bi bi-building"></i>
+                        </div>
+                        <h6>Construction</h6>
+                        <small>520 Jobs</small>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 category-item" data-search="sales marketing business">
+                    <div class="industry-card">
+                        <div class="industry-icon info-color">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </div>
+                        <h6>Sales & Marketing</h6>
+                        <small>710 Jobs</small>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 category-item" data-search="transportation logistics truck driving">
+                    <div class="industry-card">
+                        <div class="industry-icon dark-color">
+                            <i class="bi bi-truck"></i>
+                        </div>
+                        <h6>Transportation</h6>
+                        <small>380 Jobs</small>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 category-item" data-search="hospitality hotel restaurant tourism">
+                    <div class="industry-card">
+                        <div class="industry-icon purple-color">
+                            <i class="bi bi-cup-hot-fill"></i>
+                        </div>
+                        <h6>Hospitality</h6>
+                        <small>590 Jobs</small>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Hiring Categories -->
+    <section class="top-hiring py-5">
+        <div class="container">
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="fw-bold">Top Hiring Categories</h3>
+                <a href="#" class="text-decoration-none fw-semibold text-primary">View All</a>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6 category-item" data-search="software developer programming coding it">
+                    <div class="hiring-card">
+                        <div class="card-icon bg-primary">
+                            <i class="bi bi-code-slash"></i>
+                        </div>
+                        <div class="card-content">
+                            <h5>Software Developer</h5>
+                            <p>1,250 Open Positions</p>
+                        </div>
+                        <div class="arrow">
+                            <i class="bi bi-arrow-right-circle-fill"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 category-item" data-search="customer support service helpdesk">
+                    <div class="hiring-card">
+                        <div class="card-icon bg-success">
+                            <i class="bi bi-headset"></i>
+                        </div>
+                        <div class="card-content">
+                            <h5>Customer Support</h5>
+                            <p>950 Open Positions</p>
+                        </div>
+                        <div class="arrow">
+                            <i class="bi bi-arrow-right-circle-fill"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 category-item" data-search="healthcare medical nurse doctor">
+                    <div class="hiring-card">
+                        <div class="card-icon bg-danger">
+                            <i class="bi bi-heart-pulse-fill"></i>
+                        </div>
+                        <div class="card-content">
+                            <h5>Healthcare</h5>
+                            <p>830 Open Positions</p>
+                        </div>
+                        <div class="arrow">
+                            <i class="bi bi-arrow-right-circle-fill"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 category-item" data-search="marketing advertising digital sales">
+                    <div class="hiring-card">
+                        <div class="card-icon bg-warning">
+                            <i class="bi bi-megaphone-fill"></i>
+                        </div>
+                        <div class="card-content">
+                            <h5>Marketing</h5>
+                            <p>710 Open Positions</p>
+                        </div>
+                        <div class="arrow">
+                            <i class="bi bi-arrow-right-circle-fill"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 category-item" data-search="finance banking accounting">
+                    <div class="hiring-card">
+                        <div class="card-icon bg-info">
+                            <i class="bi bi-cash-stack"></i>
+                        </div>
+                        <div class="card-content">
+                            <h5>Finance</h5>
+                            <p>620 Open Positions</p>
+                        </div>
+                        <div class="arrow">
+                            <i class="bi bi-arrow-right-circle-fill"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 category-item" data-search="engineering mechanical civil electrical">
+                    <div class="hiring-card">
+                        <div class="card-icon bg-secondary">
+                            <i class="bi bi-gear-fill"></i>
+                        </div>
+                        <div class="card-content">
+                            <h5>Engineering</h5>
+                            <p>540 Open Positions</p>
+                        </div>
+                        <div class="arrow">
+                            <i class="bi bi-arrow-right-circle-fill"></i>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+
+
+
+  <div class="col-lg-4 col-md-6 category-item" data-search="engineering mechanical civil electrical">
+                    <div class="hiring-card">
+                        <div class="card-icon bg-secondary">
+                            <i class="bi bi-gear-fill"></i>
+                        </div>
+                        <div class="card-content">
+                            <h5>Cleaning/House help</h5>
+                            <p>600 Open Positions</p>
+                        </div>
+                        <div class="arrow">
+                            <i class="bi bi-arrow-right-circle-fill"></i>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="cta-box">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <h2>Ready to Find Your Dream Job?</h2>
+                        <p>
+                            Join thousands of professionals discovering
+                            amazing career opportunities every day.
+                        </p>
+                        <div class="mt-4">
+                            <a href="Job.html" class="btn btn-light btn-lg me-3">
+                                <i class="bi bi-search me-2"></i>
+                                Find Jobs
+                            </a>
+                            <a href="sign_up.html" class="btn btn-outline-light btn-lg">
+                                <i class="bi bi-person-plus-fill me-2"></i>
+                                Create Account
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 text-center">
+                        <div class="cta-icon">
+                            <i class="bi bi-briefcase-fill"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h2 class="logo">BELLMY</h2>
+                    <p>
+                        Bellmy connects talented professionals with top employers
+                        around the world. Search jobs, build your career, and find
+                        your dream opportunity.
+                    </p>
+                    <div class="social-icons">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="Job.html">Find Jobs</a></li>
+                        <li><a href="#">Companies</a></li>
+                        <li><a href="Categories.html">Categories</a></li>
+                        <li><a href="#">About Us</a></li>
+                    </ul>
+                </div>
+
+               
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Contact</h5>
+                    <p><i class="bi bi-geo-alt-fill me-2"></i>Monrovia, Liberia</p>
+                    <p><i class="bi bi-envelope-fill me-2"></i>bellmybellmy6@gmail.com</p>
+                    <p><i class="bi bi-telephone-fill me-2"></i>+231 77 000 0000</p>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="text-center">
+                <p class="copyright">
+                    © 2026 <strong>Bellmy</strong>. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Your Custom JavaScript -->
+    <script src="main.js"></script>
+
+</body>
+</html>

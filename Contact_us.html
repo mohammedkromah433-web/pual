@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Bellmy IT Solutions</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Your Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+    <a href="https://wa.me/231770000000?text=Hello%20Bellmy%2C%20I%20need%20help%20with%20jobs"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   title="Chat with us on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+</a>
+
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="Logo Bellmy.png" alt="Bellmy Logo" width="50" height="50" class="me-2">
+                <span class="fw-bold fs-2 text-primary">BELLMY</span>
+            </a>
+
+            <button class="navbar-toggler border-0 shadow-none" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item me-3">
+                        <a class="nav-link text-dark fw-semibold" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item me-3">
+                        <a class="nav-link text-dark fw-semibold" href="Job.html">Jobs</a>
+                    </li>
+                    <li class="nav-item me-3">
+                        <a class="nav-link text-dark fw-semibold" href="Categories.html">Categories</a>
+                    </li>
+                    <li class="nav-item me-3">
+                        <a class="nav-link text-dark fw-semibold" href="Contact_us.html">Contact</a>
+                    </li>
+                    <li class="nav-item me-3">
+                        <a class="nav-link text-dark fw-semibold" href="about_bellmy.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fs-4 text-primary" href="#">
+                            <i class="bi bi-bell"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="contact-hero py-5 bg-primary text-white">
+        <div class="container">
+            <div class="text-center">
+                <h1 class="fw-bold display-5">Contact Bellmy</h1>
+                <p class="lead mb-0">
+                    We'd love to hear from you. Whether you have a question about jobs,
+                    employers, or your account, our team is ready to help.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form + Info Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+
+                <!-- Contact Form -->
+                <div class="col-lg-7">
+                    <div class="card border-0 shadow-sm rounded-4 p-4">
+                        <h3 class="fw-bold mb-4">Send Us a Message</h3>
+
+                        <form action="https://formspree.io/f/xdenalbl" method="POST">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Full Name</label>
+                                    <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Email Address</label>
+                                    <input type="email" name="email" class="form-control" placeholder="you@example.com" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-semibold">Subject</label>
+                                    <input type="text" name="subject" class="form-control" placeholder="How can we help?">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-semibold">Message</label>
+                                    <textarea name="message" class="form-control" rows="5" placeholder="Write your message here..." required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary px-5 py-2">
+                                        <i class="bi bi-send me-2"></i> Send Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-5">
+                    <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                        <h3 class="fw-bold mb-4">Get in Touch</h3>
+
+                        <div class="d-flex mb-4">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3"
+                                 style="width:50px; height:50px; flex-shrink:0;">
+                                <i class="bi bi-geo-alt-fill fs-5"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1">Location</h6>
+                                <p class="text-muted mb-0">India</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex mb-4">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3"
+                                 style="width:50px; height:50px; flex-shrink:0;">
+                                <i class="bi bi-envelope-fill fs-5"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1">Email</h6>
+                                <p class="text-muted mb-0">support@bellmy.com</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex mb-4">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3"
+                                 style="width:50px; height:50px; flex-shrink:0;">
+                                <i class="bi bi-telephone-fill fs-5"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1">Phone</h6>
+                                <p class="text-muted mb-0">+91 6284 741 385</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3"
+                                 style="width:50px; height:50px; flex-shrink:0;">
+                                <i class="bi bi-clock-fill fs-5"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1">Working Hours</h6>
+                                <p class="text-muted mb-0">Mon - Sat: 9:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Submission Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="p-4 rounded-4 shadow-sm border border-2 border-primary bg-white">
+
+                        <h2 class="text-primary fw-bold text-center mb-4">
+                            <i class="bi bi-file-earmark-person me-2"></i>CV Submission
+                        </h2>
+
+                        <form id="cv-form" action="https://formspree.io/f/xdenalbl" method="POST">
+
+                            <!-- CV Type -->
+                            <div class="mb-4">
+                                <label for="cv-type" class="form-label fw-bold text-primary">
+                                    Select CV Type
+                                </label>
+                                <select class="form-select border-primary" id="cv-type" name="cv_type" required>
+                                    <option value="" selected disabled>Choose CV Type</option>
+                                    <option value="original">📄 Original CV</option>
+                                    <option value="ai">🤖 AI Generated CV</option>
+                                </select>
+                            </div>
+
+                            <!-- File Upload -->
+                            <div class="mb-4">
+                                <label for="cv-input" class="form-label fw-bold text-primary">
+                                    Upload CV File
+                                </label>
+                                <input type="file" class="form-control border-primary" id="cv-input" accept=".pdf,.doc,.docx" required>
+                                <small class="text-muted">Accepted formats: PDF, DOC, DOCX</small>
+                            </div>
+
+                            <!-- Hidden Field for Cloudinary URL -->
+                            <input type="hidden" name="cv_url" id="cv-url">
+                            <input type="hidden" name="_subject" value="New CV Submission - Bellmy">
+
+                            <!-- Status -->
+                            <div id="upload-status" class="mb-3 text-center fw-bold small"></div>
+
+                            <!-- Submit -->
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-primary fw-bold py-2" id="submit-btn">
+                                    Submit CV
+                                </button>
+                            </div>
+
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Frequently Asked Questions</h2>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+
+                        <div class="accordion-item mb-3 border-0 shadow-sm rounded-3 overflow-hidden">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button fw-semibold" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    How do I apply for a job?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Create an account, upload your CV, browse available jobs, and click the <strong>Apply</strong> button on any job listing.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item mb-3 border-0 shadow-sm rounded-3 overflow-hidden">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-semibold" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Is Bellmy free for job seekers?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes, Bellmy is completely free for job seekers. You can create an account, upload your CV, and apply to unlimited jobs at no cost.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item mb-3 border-0 shadow-sm rounded-3 overflow-hidden">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-semibold" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    How long does it take to get a response after applying?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Response times vary by employer. Most companies respond within 3–7 working days. But for Bellmy we response to  your application after 24 to 48 hours You can track your applications in the Jobs section thank you.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item mb-3 border-0 shadow-sm rounded-3 overflow-hidden">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-semibold" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    Can I upload more than one CV?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes. You can upload both your original CV and an AI-generated version. Employers will be able to view the version you select when applying.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item mb-3 border-0 shadow-sm rounded-3 overflow-hidden">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-semibold" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    How can employers post jobs on Bellmy?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Employers can contact us through this page or email <strong>bellmybellmy6@gmail.com</strong>. Our team will guide them through the process of creating a company account and posting jobs.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-4">Find Us</h2>
+            <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow">
+                <!-- Replace the src with your actual Google Maps embed link -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.0!2d77.0!3d12.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDAwJzAwLjAiTiA3N8KwMDAnMDAuMCJF!5e0!3m2!1sen!2sin!4v1600000000000!5m2!1sen!2sin"
+                    allowfullscreen
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            <p class="text-center text-muted mt-3 small">
+                Note: Replace the map embed code with your actual location from Google Maps.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="contact-footer pt-5 pb-4 bg-dark text-white">
+        <div class="container">
+            <div class="row gy-4">
+
+                <!-- Company -->
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="Logo Bellmy.jpeg" width="50" class="me-3" alt="Bellmy Logo">
+                        <h3 class="text-white fw-bold m-0">BELLMY</h3>
+                    </div>
+                    <p class="text-light">
+                        Bellmy connects talented professionals with trusted employers.
+                        Search jobs, upload your CV, and build your career with confidence.
+                    </p>
+                    <div class="social-links mt-3">
+                        <a href="#" class="text-white me-3 fs-5"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-3 fs-5"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white me-3 fs-5"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="text-white fs-5"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="Job.html" class="text-light text-decoration-none">Jobs</a></li>
+                        <li class="mb-2"><a href="Categories.html" class="text-light text-decoration-none">Categories</a></li>
+                        <li class="mb-2"><a href="Contact_us.html" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-geo-alt-fill me-2"></i>India</li>
+                        <li class="mb-2"><i class="bi bi-envelope-fill me-2"></i>bellmybellmy6@gmail.com</li>
+                        <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i>+91 6284 741 385</li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-3">Newsletter</h5>
+                    <p class="text-light">Get the latest jobs directly in your inbox.</p>
+                    <form action="https://formspree.io/f/xdenalbl" method="POST">
+                        <div class="input-group">
+                            <input type="email" name="email" class="form-control" placeholder="Email Address" required>
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </div>
+                        <input type="hidden" name="_subject" value="New Newsletter Subscription - Bellmy">
+                    </form>
+                </div>
+
+            </div>
+
+            <hr class="border-secondary my-4">
+
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0 text-light">© 2026 Bellmy. All Rights Reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-light text-decoration-none">Privacy Policy</a>
+                    <span class="mx-2 text-secondary">|</span>
+                    <a href="#" class="text-light text-decoration-none">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- CV Upload Script -->
+    <script>
+    document.getElementById('cv-form').addEventListener('submit', async function (e) {
+        e.preventDefault();
+
+        const fileInput = document.getElementById('cv-input');
+        const file = fileInput.files[0];
+        const status = document.getElementById('upload-status');
+        const submitBtn = document.getElementById('submit-btn');
+        const cvUrlField = document.getElementById('cv-url');
+
+        if (!file) {
+            alert('Please select a CV file.');
+            return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Uploading...';
+        status.textContent = 'Uploading your CV to Cloudinary...';
+        status.className = 'mb-3 text-primary fw-bold small text-center';
+
+        const formData = new FormData();
+        formData.append('file', file);
+        formData.append('upload_preset', 'bellmy_cv_upload');
+
+        try {
+            const response = await fetch(
+                'https://api.cloudinary.com/v1_1/rrwqi4oe/raw/upload',
+                {
+                    method: 'POST',
+                    body: formData
+                }
+            );
+
+            const data = await response.json();
+
+            if (data.secure_url) {
+                cvUrlField.value = data.secure_url;
+                status.textContent = 'Upload successful! Sending form...';
+                status.className = 'mb-3 text-success fw-bold small text-center';
+                this.submit();
+            } else {
+                throw new Error(data.error?.message || 'Upload failed');
+            }
+
+        } catch (error) {
+            console.error(error);
+            status.textContent = 'Upload failed: ' + error.message;
+            status.className = 'mb-3 text-danger fw-bold small text-center';
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Submit CV';
+        }
+    });
+    </script>
+
+    <script src="main.js"></script>
+</body>
+</html>

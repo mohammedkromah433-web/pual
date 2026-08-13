@@ -1,0 +1,1482 @@
+/* ==========================================================================
+   GLOBAL VARIABLES & RESET
+   ========================================================================== */
+:root {
+  --primary-blue: #0d5be1;
+  --dark-blue: #0047c2;
+  --bg-light: #f8fafc;
+  --white: #ffffff;
+  --text-main: #222222;
+  --text-muted: #6c757d;
+}
+
+/* ==========================================================================
+   NAVBAR & MOBILE MENU
+   ========================================================================== */
+.navbar {
+  background: var(--white);
+}
+
+.navbar-brand {
+  color: var(--primary-blue) !important;
+  font-weight: 700;
+}
+
+.nav-link {
+  color: #444 !important;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--primary-blue) !important;
+}
+
+/* WhatsApp Floating Button */
+.whatsapp-float {
+    position: fixed;
+    bottom: 90px;          /* Higher so it stays above bottom nav */
+    right: 20px;
+    background-color: #25D366;
+    color: white !important;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    font-size: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    z-index: 1050;         /* Higher than Bootstrap navbar */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    background-color: #1da851;
+    color: white !important;
+    transform: scale(1.08);
+}
+
+/* On larger screens, move it lower */
+@media (min-width: 768px) {
+    .whatsapp-float {
+        bottom: 30px;
+        right: 30px;
+        width: 60px;
+        height: 60px;
+        font-size: 32px;
+    }
+}
+
+/* Optional: Make it slightly smaller on mobile */
+@media (max-width: 576px) {
+    .whatsapp-float {
+        width: 55px;
+        height: 55px;
+        font-size: 28px;
+        bottom: 20px;
+        right: 20px;
+    }
+}
+@media (max-width: 991px) {
+  .mobile-menu {
+    background: #f8faff;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  }
+
+  .mobile-menu .nav-item {
+    border-bottom: 1px solid #e8eef9;
+  }
+
+  .mobile-menu .nav-item:last-child {
+    border-bottom: none;
+  }
+
+  .mobile-menu .nav-link {
+    padding: 12px 15px;
+    border-radius: 10px;
+  }
+
+  .mobile-menu .nav-link:hover {
+    background: var(--primary-blue);
+    color: var(--white) !important;
+  }
+}
+
+/* ==========================================================================
+   HERO & SEARCH SECTIONS
+   ========================================================================== */
+.hero-section {
+  background-color: var(--white);
+}
+
+.contact-hero {
+  background: var(--bg-light);
+}
+
+.hero-box {
+  background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+  border-radius: 25px;
+  padding: 70px 30px;
+  color: var(--white);
+}
+
+.hero-box h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.hero-box h2 {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero-box p {
+  font-size: 18px;
+  margin: 0 auto 30px;
+  color: #eaf2ff;
+  max-width: 700px;
+}
+
+.search-box {
+  position: relative;
+}
+
+.search-box i {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #777;
+  font-size: 18px;
+}
+
+.search-box input {
+  height: 60px;
+  border: none;
+  border-radius: 12px;
+  padding-left: 50px;
+  font-size: 16px;
+}
+
+.search-box input:focus {
+  box-shadow: none;
+  border: none;
+}
+
+/* ==========================================================================
+   CARDS & BADGES
+   ========================================================================== */
+.card {
+  border-radius: 18px;
+}
+
+.job-icon {
+  font-size: 36px;
+  color: #2f80ed;
+}
+
+.job-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.job-location {
+  color: #666;
+  font-size: 14px;
+}
+
+.location-icon {
+  color: #2f80ed;
+}
+
+.job-time {
+  color: #777;
+  font-size: 13px;
+}
+
+.urgent-badge {
+  background: #ffeaea;
+  color: #e53935;
+  border: 1px solid #f5b4b4;
+  padding: 5px 10px;
+  font-size: 11px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.see-all {
+  color: var(--primary-blue);
+  font-size: 15px;
+}
+
+/* ==========================================================================
+   CATEGORIES & INDUSTRIES
+   ========================================================================== */
+.category-item {
+  text-align: center;
+}
+
+.category-icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 10px;
+  color: var(--white);
+  font-size: 30px;
+}
+
+.category-item h6 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.popular-categories,
+.browse-industry,
+.top-hiring {
+  background: #f8f9fa;
+}
+
+.category-card {
+  background: var(--white);
+  border-radius: 18px;
+  padding: 25px 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.category-card:hover,
+.industry-card:hover {
+  transform: translateY(-6px);
+}
+
+.category-card h5 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.category-card p {
+  color: var(--text-muted);
+  margin: 0;
+  font-size: 14px;
+}
+
+.icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  color: var(--white);
+}
+
+.industry-card {
+  background: var(--white);
+  border-radius: 18px;
+  padding: 25px 15px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.industry-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 18px;
+  color: var(--white);
+  font-size: 30px;
+}
+
+.industry-card h6 {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.industry-card small {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.hiring-card {
+  background: var(--white);
+  border-radius: 18px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.hiring-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--white);
+  font-size: 28px;
+}
+
+.card-content {
+  flex: 1;
+  margin-left: 15px;
+}
+
+.card-content h5 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.card-content p {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin: 0;
+}
+
+.arrow i {
+  color: #0d6efd;
+  font-size: 24px;
+}
+
+/* Category & Industry Theme Colors */
+.urgent { background: #f44336; }
+.location { background: #1976d2; }
+.relocation { background: #6a3de8; }
+.help { background: #2aa7f8; }
+.engineering { background: #0d6efd; }
+.healthcare { background: #dc3545; }
+.marketing { background: #ffc107; }
+.finance { background: #198754; }
+.info-color { background: #0dcaf0; }
+.dark-color { background: #343a40; }
+.purple-color { background: #6f42c1; }
+
+/* ==========================================================================
+   CALL TO ACTION (CTA)
+   ========================================================================== */
+.cta-section {
+  background: #f8f9fa;
+}
+
+.cta-box {
+  background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+  border-radius: 25px;
+  padding: 60px 45px;
+  color: var(--white);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.cta-box h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.cta-box p {
+  font-size: 18px;
+  color: #eaf2ff;
+  max-width: 600px;
+}
+
+.cta-icon {
+  width: 170px;
+  height: 170px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+.cta-icon i {
+  font-size: 90px;
+  color: var(--white);
+}
+
+@media (max-width: 768px) {
+  .cta-box {
+    text-align: center;
+    padding: 40px 25px;
+  }
+
+  .cta-box h2 {
+    font-size: 30px;
+  }
+
+  .cta-box p {
+    font-size: 16px;
+  }
+
+  .cta-icon {
+    margin-top: 30px;
+    width: 120px;
+    height: 120px;
+  }
+
+  .cta-icon i {
+    font-size: 60px;
+  }
+}
+
+/* ==========================================================================
+   CONTACT SECTION & FORMS
+   ========================================================================== */
+.contact-section {
+  background: #f5f9ff;
+}
+
+.contact-info {
+  background: linear-gradient(180deg, var(--primary-blue), var(--dark-blue));
+  color: var(--white);
+  border-radius: 20px;
+  padding: 40px 30px;
+  height: 100%;
+}
+
+.contact-info h3 {
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  color: #eaf2ff;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  margin-top: 25px;
+}
+
+.form-box {
+  background: var(--white);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.form-label {
+  font-weight: 600;
+  color: #333;
+}
+
+.form-control,
+.form-select {
+  height: 55px;
+  border-radius: 12px;
+}
+
+textarea.form-control {
+  height: auto;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--primary-blue);
+  box-shadow: none;
+}
+
+/* Buttons */
+.btn-primary {
+  background: var(--primary-blue);
+  border: none;
+  padding: 14px 35px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: var(--dark-blue);
+}
+
+.btn-light {
+  color: blue;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 50px;
+}
+
+.btn-outline-light {
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   CAREERS PAGE
+   ========================================================================== */
+.career-hero {
+  background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+  color: var(--white);
+  padding: 100px 0;
+}
+
+.career-hero h1 {
+  font-size: 52px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.career-hero p {
+  font-size: 18px;
+  color: #eaf2ff;
+  max-width: 700px;
+  margin: auto;
+}
+
+.upload-section {
+  background: #f5f9ff;
+  padding: 80px 0;
+}
+
+.upload-card {
+  background: var(--white);
+  border-radius: 25px;
+  padding: 45px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.upload-card h2 {
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--primary-blue);
+  margin-bottom: 10px;
+}
+
+.upload-card p {
+  color: var(--text-muted);
+  margin-bottom: 35px;
+}
+
+.upload-card .form-control,
+.upload-card .form-select {
+  height: 55px;
+  border-radius: 12px;
+  border: 1px solid #d9d9d9;
+}
+
+.upload-card textarea.form-control {
+  height: auto;
+}
+
+.upload-card .form-control:focus,
+.upload-card .form-select:focus {
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 0.15rem rgba(13, 91, 225, 0.15);
+}
+
+/* CV Upload Box */
+.cv-upload {
+  border: 2px dashed var(--primary-blue);
+  border-radius: 18px;
+  padding: 45px;
+  text-align: center;
+  background: #f8faff;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.cv-upload:hover {
+  background: #eef5ff;
+}
+
+.cv-upload i {
+  font-size: 65px;
+  color: var(--primary-blue);
+  margin-bottom: 15px;
+}
+
+.cv-upload h5 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.cv-upload p {
+  margin: 0;
+  color: #777;
+}
+
+.cv-upload input {
+  display: none;
+}
+
+.file-name {
+  margin-top: 15px;
+  color: var(--primary-blue);
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Benefits & Tips */
+.benefits {
+  padding: 80px 0;
+  background: var(--white);
+}
+
+.benefit-card,
+.tip-card {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 35px 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  height: 100%;
+}
+
+.benefit-card {
+  text-align: center;
+}
+
+.tip-card {
+  padding: 30px;
+}
+
+.benefit-card:hover,
+.tip-card:hover {
+  transform: translateY(-8px);
+}
+
+.benefit-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  background: var(--primary-blue);
+  color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 35px;
+}
+
+.benefit-card h4 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.benefit-card p,
+.tip-card p {
+  color: #666;
+}
+
+.career-tips {
+  background: var(--bg-light);
+  padding: 80px 0;
+}
+
+.tip-card i {
+  font-size: 45px;
+  color: var(--primary-blue);
+  margin-bottom: 20px;
+}
+
+.tip-card h5 {
+  font-weight: 700;
+}
+
+/* Career CTA */
+.career-cta {
+  background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+  color: var(--white);
+  padding: 70px 0;
+}
+
+.career-cta h2 {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.career-cta p {
+  color: #eaf2ff;
+  font-size: 18px;
+}
+
+.btn-career {
+  background: var(--primary-blue);
+  color: var(--white);
+  padding: 14px 35px;
+  border-radius: 50px;
+  font-weight: 600;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-career:hover {
+  background: var(--dark-blue);
+  color: var(--white);
+}
+
+/* Career Media Queries */
+@media (max-width: 991px) {
+  .upload-card {
+    padding: 30px;
+  }
+
+  .career-hero {
+    padding: 70px 0;
+  }
+
+  .career-hero h1 {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 768px) {
+  .upload-card,
+  .cv-upload {
+    padding: 25px;
+  }
+
+  .career-hero h1 {
+    font-size: 30px;
+  }
+
+  .career-hero p {
+    font-size: 16px;
+  }
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+.footer {
+  background: #0d47a1;
+  color: var(--white);
+}
+
+.logo {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.footer p,
+.footer ul li a,
+.copyright {
+  color: #d9e4ff;
+}
+
+.footer p {
+  line-height: 1.8;
+}
+
+.footer h5 {
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.footer ul li {
+  margin-bottom: 12px;
+}
+
+.footer ul li a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer ul li a:hover {
+  color: var(--white);
+  padding-left: 6px;
+}
+
+footer a {
+  transition: 0.3s;
+}
+
+footer a:hover {
+  color: #0d6efd !important;
+}
+
+footer .form-control,
+footer .btn {
+  border-radius: 10px;
+}
+
+.social-icons {
+  margin-top: 20px;
+}
+
+.social-icons a {
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.15);
+  color: var(--white);
+  border-radius: 50%;
+  margin-right: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: var(--white);
+  color: #0d47a1;
+}
+
+hr {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.copyright {
+  margin: 0;
+}
+
+/* ===============================
+   Bellmy Careers Upload CV
+=================================*/
+
+.upload-section{
+    background:#F8FAFC;
+}
+
+.upload-card{
+    background:#fff;
+    padding:50px;
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.upload-icon{
+    width:90px;
+    height:90px;
+    margin:auto;
+    background  ;
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:40px;
+}
+
+.upload-box{
+    border:2px dashed #0D5BE1;
+    border-radius:18px;
+    padding:35px;
+    background:#F5F9FF;
+    transition:.3s;
+}
+
+.upload-box:hover{
+    background:#EEF5FF;
+}
+
+.upload-box input{
+    margin-top:20px;
+}
+
+.upload-card .form-control{
+    border-radius:12px;
+    height:55px;
+}
+
+.upload-card textarea.form-control{
+    height:auto;
+}
+
+.upload-card .form-control:focus{
+    border-color:yellow;
+    box-shadow:none;
+}
+
+.upload-card .btn{
+    border-radius:12px;
+    padding:14px 40px;
+    font-weight:600;
+}
+
+@media(max-width:768px){
+
+.upload-card{
+    padding:30px;
+}
+
+.upload-box{
+    padding:25px;
+}
+
+}
+
+/*==========================
+    Bellmy Contact Footer
+==========================*/
+
+.contact-footer{
+
+    background:linear-gradient(135deg,#0D5BE1,#003C99);
+
+    color:#fff;
+
+}
+
+.contact-footer h5{
+
+    color:#FFD54A;
+
+    margin-bottom:20px;
+
+    font-weight:700;
+
+}
+
+.contact-footer p{
+
+    color:#EAF2FF;
+
+    line-height:1.8;
+
+}
+
+.contact-footer ul li{
+
+    margin-bottom:15px;
+
+}
+
+.contact-footer ul li a{
+
+    color:#EAF2FF;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.contact-footer ul li a:hover{
+
+    color:#FFD54A;
+
+    padding-left:6px;
+
+}
+
+.contact-list i{
+
+    color:#FFD54A;
+
+    margin-right:10px;
+
+}
+
+.social-links a{
+
+    width:45px;
+
+    height:45px;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.12);
+
+    color:#FFD54A;
+
+    font-size:20px;
+
+    text-decoration:none;
+
+    margin-right:10px;
+
+    transition:.3s;
+
+}
+
+.social-links a:hover{
+
+    background:#FFD54A;
+
+    color:#003C99;
+
+    transform:translateY(-5px);
+
+}
+
+.contact-footer .form-control{
+
+    border:none;
+
+    border-radius:10px 0 0 10px;
+
+}
+
+.contact-footer .btn-warning{
+
+    border-radius:0 10px 10px 0;
+
+    background:#FFD54A;
+
+    color:#003C99;
+
+    border:none;
+
+    font-weight:700;
+
+}
+
+.contact-footer .btn-warning:hover{
+
+    background:#FFC107;
+
+}
+
+.contact-footer hr{
+
+    border-color:rgba(255,255,255,.15);
+
+    margin:40px 0 20px;
+
+}
+
+.copyright{
+
+    color:#EAF2FF;
+
+}
+
+.contact-footer .text-md-end a{
+
+    color:#FFD54A;
+
+    text-decoration:none;
+
+}
+
+.contact-footer .text-md-end a:hover{
+
+    color:#fff;
+
+}
+
+/* ==========================
+   BELLMY FOOTER
+========================== */
+
+.bellmy-footer{
+    background:linear-gradient(135deg,#0D5BE1,#003C99);
+}
+
+/* Company Name */
+.bellmy-footer h3{
+    color:#FFD54A !important;
+    font-weight:700;
+}
+
+/* Section Titles */
+.bellmy-footer h5{
+    color:#FFD54A;
+    font-weight:700;
+}
+
+/* Paragraphs */
+.bellmy-footer p{
+    color:#EAF2FF;
+}
+
+/* Footer Links */
+.bellmy-footer a{
+    color:#EAF2FF !important;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.bellmy-footer a:hover{
+    color:#FFD54A !important;
+}
+
+/* Contact Icons */
+.bellmy-footer p i{
+    color:#FFD54A;
+}
+
+/* Social Icons */
+
+.bellmy-footer .d-flex a{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:rgba(255,255,255,.15);
+    transition:.3s;
+}
+
+.bellmy-footer .d-flex a:hover{
+    background:#FFD54A;
+    color:#003C99 !important;
+    transform:translateY(-5px);
+}
+
+/* Newsletter */
+
+.bellmy-footer .form-control{
+    border:none;
+    border-radius:10px 0 0 10px;
+    height:48px;
+}
+
+.bellmy-footer .form-control:focus{
+    box-shadow:none;
+}
+
+/* Subscribe Button */
+
+.bellmy-footer .btn-primary{
+    background:#FFD54A;
+    color:#003C99;
+    border:none;
+    font-weight:700;
+    border-radius:0 10px 10px 0;
+}
+
+.bellmy-footer .btn-primary:hover{
+    background:#FFC107;
+    color:#003C99;
+}
+
+/* Horizontal Line */
+
+.bellmy-footer hr{
+    border-color:rgba(255,255,255,.2);
+}
+
+/* Copyright */
+
+.bellmy-footer .mb-0{
+    color:#EAF2FF;
+}
+
+/* Bottom Links */
+
+.bellmy-footer .text-md-end a{
+    margin-left:15px;
+}
+
+.bellmy-footer .text-md-end a:hover{
+    color:#FFD54A !important;
+}
+
+/*====================================
+      BELLMY FOOTER (Blue & Yellow)
+=====================================*/
+
+.footer{
+    background:linear-gradient(135deg,#0D5BE1,#003C99);
+    color:#fff;
+}
+
+/* Logo */
+
+.footer .logo{
+    color:#FFD54A;
+    font-size:34px;
+    font-weight:700;
+    margin-bottom:20px;
+    letter-spacing:1px;
+}
+
+/* Headings */
+
+.footer h5{
+    color:#FFD54A;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+/* Paragraphs */
+
+.footer p{
+    color:#EAF2FF;
+    line-height:1.8;
+}
+
+/* Links */
+
+.footer ul{
+    padding-left:0;
+}
+
+.footer ul li{
+    list-style:none;
+    margin-bottom:12px;
+}
+
+.footer ul li a{
+    color:#EAF2FF;
+    text-decoration:none;
+    transition:all .3s ease;
+}
+
+.footer ul li a:hover{
+    color:#FFD54A;
+    padding-left:8px;
+}
+
+/* Contact Icons */
+
+.footer p i{
+    color:#FFD54A;
+}
+
+/* Social Icons */
+
+.footer .social-icons{
+    margin-top:25px;
+}
+
+.footer .social-icons a{
+    width:45px;
+    height:45px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    margin-right:10px;
+    border-radius:50%;
+    background:rgba(255,255,255,.15);
+    color:#FFD54A;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.footer .social-icons a:hover{
+    background:#FFD54A;
+    color:#003C99;
+    transform:translateY(-5px);
+}
+
+/* Divider */
+
+.footer hr{
+    border-color:rgba(255,255,255,.2);
+    margin:35px 0 20px;
+}
+
+/* Copyright */
+
+.footer .copyright{
+    color:#EAF2FF;
+    font-size:15px;
+}
+
+.footer .copyright strong{
+    color:#FFD54A;
+}
+
+/* Responsive */
+
+@media (max-width:768px){
+
+.footer{
+    text-align:center;
+}
+
+.footer .social-icons{
+    justify-content:center;
+}
+
+.footer .social-icons a{
+    margin:5px;
+}
+
+}
+
+/*====================================
+        BELLMY HOME FOOTER
+=====================================*/
+
+.home-footer{
+    background:linear-gradient(135deg,#0D5BE1,#003C99);
+    color:#fff;
+}
+
+/* Company Name */
+.home-footer h3{
+    color:#FFD54A !important;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+/* Footer Headings */
+.home-footer h5{
+    color:#FFD54A;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+/* Paragraphs */
+.home-footer p{
+    color:#EAF2FF;
+    line-height:1.8;
+}
+
+/* Quick Links */
+.home-footer ul{
+    padding-left:0;
+}
+
+.home-footer ul li{
+    list-style:none;
+    margin-bottom:12px;
+}
+
+.home-footer ul li a{
+    color:#EAF2FF !important;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.home-footer ul li a:hover{
+    color:#FFD54A !important;
+    padding-left:8px;
+}
+
+/* Social Icons */
+.home-footer .mt-3 a{
+    width:45px;
+    height:45px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    background:rgba(255,255,255,.15);
+    color:#FFD54A !important;
+    border-radius:50%;
+    margin-right:10px;
+    transition:.3s;
+}
+
+.home-footer .mt-3 a:hover{
+    background:#FFD54A;
+    color:#003C99 !important;
+    transform:translateY(-5px);
+}
+
+/* Contact Form */
+.home-footer .form-control{
+    background:#ffffff;
+    border:none;
+    border-radius:12px;
+    padding:12px 15px;
+}
+
+.home-footer .form-control:focus{
+    box-shadow:0 0 0 .2rem rgba(255,213,74,.25);
+    border:none;
+}
+
+/* Button */
+.home-footer .btn-primary{
+    background:#FFD54A;
+    color:#003C99;
+    border:none;
+    font-weight:700;
+    border-radius:12px;
+    padding:12px;
+    transition:.3s;
+}
+
+.home-footer .btn-primary:hover{
+    background:#FFC107;
+    color:#003C99;
+}
+
+/* Divider */
+.home-footer hr{
+    border-color:rgba(255,255,255,.2);
+    margin:35px 0 20px;
+}
+
+/* Copyright */
+.home-footer .text-center p{
+    color:#EAF2FF !important;
+}
+
+/* Responsive */
+@media (max-width:768px){
+
+.home-footer{
+    text-align:center;
+}
+
+.home-footer .mt-3{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.home-footer .mt-3 a{
+    margin:6px;
+}
+
+}
+
+/* ==========================
+   Bellmy CV Upload Section
+========================== */
+
+.upload-box{
+    background:#F8FAFC;
+    border:2px dashed #0D5BE1;
+    border-radius:20px;
+    padding:40px;
+    transition:.3s;
+}
+
+.upload-box:hover{
+    background:#EEF5FF;
+}
+
+.upload-box .form-control{
+    height:55px;
+    border-radius:12px;
+}
+
+.upload-box .form-control:focus{
+    border-color:#0D5BE1;
+    box-shadow:none;
+}
+
+.upload-box h4{
+    color:#0D5BE1;
+    font-weight:700;
+}
+
+.upload-box .form-label{
+    color:#222;
+}

@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bellmy IT Solutions – Jobs</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<a href="https://wa.me/231770000000?text=Hello%20Bellmy%2C%20I%20need%20help%20with%20jobs"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   title="Chat with us on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+</a>
+
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img src="Logo Bellmy.png" alt="Bellmy Logo" width="50" height="50" class="me-2">
+            <span class="fw-bold fs-2 text-primary">BELLMY</span>
+        </a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav align-items-center">
+                <li class="nav-item me-3">
+                    <a class="nav-link text-dark fw-semibold" href="index.html">Home</a>
+                </li>
+                <li class="nav-item me-3">
+                    <a class="nav-link text-dark fw-semibold active" href="Job.html">Jobs</a>
+                </li>
+                <li class="nav-item me-3">
+                    <a class="nav-link text-dark fw-semibold" href="Categories.html">Categories</a>
+                </li>
+                <li class="nav-item me-3">
+                    <a class="nav-link text-dark fw-semibold" href="Contact_us.html">Contact</a>
+                </li>
+                <li class="nav-item me-3">
+                    <a class="nav-link text-dark fw-semibold" href="about_bellmy.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fs-4 text-primary" href="#"><i class="bi bi-bell"></i></a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ================= PAGE HEADER ================= -->
+<section class="bg-primary text-white py-5">
+    <div class="container text-center">
+        <h1 class="fw-bold mb-3">Find Your Next Job</h1>
+        <p class="lead mb-0">Browse thousands of job opportunities that match your skills and career goals.</p>
+    </div>
+</section>
+
+<!-- ================= SEARCH & FILTER ================= -->
+<section class="py-4 bg-light">
+    <div class="container">
+        <div class="row g-3 align-items-center">
+
+            <!-- Search -->
+            <div class="col-lg-5">
+                <div class="input-group">
+                    <span class="input-group-text bg-white"><i class="bi bi-search"></i></span>
+                    <input type="text" id="jobSearch" class="form-control"
+                           placeholder="Search jobs, skills or company">
+                </div>
+            </div>
+
+            <!-- Category -->
+            <div class="col-lg-3">
+                <select id="categoryFilter" class="form-select">
+                    <option value="All Categories" selected>All Categories</option>
+                    <option value="IT & Software">IT & Software</option>
+                    <option value="Healthcare">Healthcare</option>
+                    <option value="Engineering">Engineering</option>
+                    <option value="Education">Education</option>
+                    <option value="Finance">Finance</option>
+                    <option value="Sales & Marketing">Sales & Marketing</option>
+                    <option value="Customer Support">Customer Support</option>
+                </select>
+            </div>
+
+            <!-- Location -->
+            <div class="col-lg-2">
+                <select id="locationFilter" class="form-select">
+                    <option value="Location" selected>Location</option>
+                    <option value="India">India</option>
+                    <option value="UAE">UAE</option>
+                    <option value="USA">USA</option>
+                    <option value="Canada">Canada</option>
+                    <option value="Germany">Germany</option>
+                    <option value="Liberia">Liberia</option>
+                    <option value="England">England</option>
+                </select>
+            </div>
+
+            <!-- Search Button -->
+            <div class="col-lg-2">
+                <button id="searchBtn" class="btn btn-primary w-100">
+                    <i class="bi bi-funnel-fill me-2"></i>Search
+                </button>
+            </div>
+        </div>
+
+        <!-- Job Type Filters -->
+        <div class="mt-4 d-flex flex-wrap gap-2" id="jobTypeFilters">
+            <button class="btn btn-primary btn-sm filter-btn" data-type="All Jobs">All Jobs</button>
+            <button class="btn btn-outline-primary btn-sm filter-btn" data-type="Full Time">Full Time</button>
+            <button class="btn btn-outline-primary btn-sm filter-btn" data-type="Part Time">Part Time</button>
+            <button class="btn btn-outline-primary btn-sm filter-btn" data-type="Remote">Remote</button>
+            <button class="btn btn-outline-primary btn-sm filter-btn" data-type="Internship">Internship</button>
+            <button class="btn btn-outline-primary btn-sm filter-btn" data-type="Freelance">Freelance</button>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FEATURED JOBS ================= -->
+<section class="py-5">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h3 class="fw-bold">Featured Jobs</h3>
+            <a href="#latestJobs" class="text-decoration-none">View All</a>
+        </div>
+
+        <div class="row g-4" id="featuredJobs">
+
+            <!-- Job 1 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="IT & Software"
+                     data-location="USA"
+                     data-type="Full Time Remote">
+                    <div class="card-body p-4">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-primary text-white rounded-circle d-inline-flex justify-content-center align-items-center"
+                                     style="width:80px;height:80px;">
+                                    <i class="bi bi-building fs-1"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h4 class="fw-bold mb-2 job-title">Senior Software Engineer</h4>
+                                <p class="text-muted mb-2"><i class="bi bi-building me-2"></i>Google Inc.</p>
+                                <p class="text-muted mb-3"><i class="bi bi-geo-alt-fill me-2"></i>California, USA</p>
+                                <span class="badge bg-primary me-2">Full Time</span>
+                                <span class="badge bg-success me-2">Remote</span>
+                                <span class="badge bg-warning text-dark">Featured</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h5 class="text-primary fw-bold">$4,500 / Month</h5>
+                                <button class="btn btn-primary mt-3 px-4"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job 2 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="Healthcare"
+                     data-location="UAE"
+                     data-type="Full Time">
+                    <div class="card-body p-4">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-success text-white rounded-circle d-inline-flex justify-content-center align-items-center"
+                                     style="width:80px;height:80px;">
+                                    <i class="bi bi-heart-pulse fs-1"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h4 class="fw-bold mb-2 job-title">Registered Nurse</h4>
+                                <p class="text-muted mb-2"><i class="bi bi-building me-2"></i>Dubai Hospital</p>
+                                <p class="text-muted mb-3"><i class="bi bi-geo-alt-fill me-2"></i>Dubai, UAE</p>
+                                <span class="badge bg-primary me-2">Full Time</span>
+                                <span class="badge bg-warning text-dark">Urgent</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h5 class="text-primary fw-bold">$3,000 / Month</h5>
+                                <button class="btn btn-primary mt-3 px-4"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+            <!-- Job 2 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="Healthcare"
+                     data-location="UAE"
+                     data-type="Full Time">
+                    <div class="card-body p-4">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-success text-white rounded-circle d-inline-flex justify-content-center align-items-center"
+                                     style="width:80px;height:80px;">
+                                    <i class="bi bi-heart-pulse fs-1"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h4 class="fw-bold mb-2 job-title">Cleaning/House help</h4>
+                                <p class="text-muted mb-2"><i class="bi bi-building me-2"></i>private home</p>
+                                <p class="text-muted mb-3"><i class="bi bi-geo-alt-fill me-2"></i>Liberia,Monrovia</p>
+                                <span class="badge bg-primary me-2">Full Time</span>
+                                <span class="badge bg-warning text-dark">Urgent</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h5 class="text-primary fw-bold">$150 / Month</h5>
+                                <button class="btn btn-primary mt-3 px-4"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            
+
+
+
+
+
+
+            <!-- Job 2 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="Healthcare"
+                     data-location="UAE"
+                     data-type="Full Time">
+                    <div class="card-body p-4">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-success text-white rounded-circle d-inline-flex justify-content-center align-items-center"
+                                     style="width:80px;height:80px;">
+                                    <i class="bi bi-heart-pulse fs-1"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h4 class="fw-bold mb-2 job-title">Cleaning/House help</h4>
+                                <p class="text-muted mb-2"><i class="bi bi-building me-2"></i>private home</p>
+                                <p class="text-muted mb-3"><i class="bi bi-geo-alt-fill me-2"></i>india,punjap</p>
+                                <span class="badge bg-primary me-2">Full Time</span>
+                                <span class="badge bg-warning text-dark">Urgent</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h5 class="text-primary fw-bold">$150 / Month</h5>
+                                <button class="btn btn-primary mt-3 px-4"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            
+
+
+
+
+
+
+
+            <!-- Job 3 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="Finance"
+                     data-location="USA"
+                     data-type="Full Time Remote">
+                    <div class="card-body p-4">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-warning text-dark rounded-circle d-inline-flex justify-content-center align-items-center"
+                                     style="width:80px;height:80px;">
+                                    <i class="bi bi-cash-stack fs-1"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h4 class="fw-bold mb-2 job-title">Financial Analyst</h4>
+                                <p class="text-muted mb-2"><i class="bi bi-building me-2"></i>JP Morgan</p>
+                                <p class="text-muted mb-3"><i class="bi bi-geo-alt-fill me-2"></i>New York, USA</p>
+                                <span class="badge bg-primary me-2">Full Time</span>
+                                <span class="badge bg-success me-2">Remote</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h5 class="text-primary fw-bold">$5,200 / Month</h5>
+                                <button class="btn btn-primary mt-3 px-4"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job 4 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="Education"
+                     data-location="India"
+                     data-type="Full Time">
+                    <div class="card-body p-4">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-info text-white rounded-circle d-inline-flex justify-content-center align-items-center"
+                                     style="width:80px;height:80px;">
+                                    <i class="bi bi-book fs-1"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h4 class="fw-bold mb-2 job-title">Mathematics Teacher</h4>
+                                <p class="text-muted mb-2"><i class="bi bi-building me-2"></i>Delhi Public School</p>
+                                <p class="text-muted mb-3"><i class="bi bi-geo-alt-fill me-2"></i>New Delhi, India</p>
+                                <span class="badge bg-primary me-2">Full Time</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h5 class="text-primary fw-bold">$1,800 / Month</h5>
+                                <button class="btn btn-primary mt-3 px-4"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= LATEST JOBS ================= -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h3 class="fw-bold">Latest Jobs</h3>
+        </div>
+
+        <div class="row g-4" id="latestJobs">
+
+            <!-- Job 5 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="IT & Software"
+                     data-location="USA"
+                     data-type="Full Time Remote">
+                    <div class="card-body">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-primary text-white rounded-circle d-flex justify-content-center align-items-center mx-auto"
+                                     style="width:70px;height:70px;">
+                                    <i class="bi bi-laptop fs-3"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h5 class="fw-bold job-title">Frontend Developer</h5>
+                                <p class="mb-1 text-muted"><i class="bi bi-building"></i> Meta</p>
+                                <p class="mb-2 text-muted"><i class="bi bi-geo-alt-fill"></i> California, USA</p>
+                                <span class="badge bg-primary">Full Time</span>
+                                <span class="badge bg-success">Remote</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h6 class="text-primary fw-bold">$4,200 / Month</h6>
+                                <button class="btn btn-primary btn-sm mt-2"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job 6 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="Healthcare"
+                     data-location="UAE"
+                     data-type="Full Time">
+                    <div class="card-body">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-success text-white rounded-circle d-flex justify-content-center align-items-center mx-auto"
+                                     style="width:70px;height:70px;">
+                                    <i class="bi bi-heart-pulse fs-3"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h5 class="fw-bold job-title">Medical Laboratory Technician</h5>
+                                <p class="mb-1 text-muted"><i class="bi bi-building"></i> Abu Dhabi Clinic</p>
+                                <p class="mb-2 text-muted"><i class="bi bi-geo-alt-fill"></i> Abu Dhabi, UAE</p>
+                                <span class="badge bg-primary">Full Time</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h6 class="text-primary fw-bold">$2,800 / Month</h6>
+                                <button class="btn btn-primary btn-sm mt-2"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job 7 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="Customer Support"
+                     data-location="India"
+                     data-type="Part Time">
+                    <div class="card-body">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-danger text-white rounded-circle d-flex justify-content-center align-items-center mx-auto"
+                                     style="width:70px;height:70px;">
+                                    <i class="bi bi-headset fs-3"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h5 class="fw-bold job-title">Customer Support Officer</h5>
+                                <p class="mb-1 text-muted"><i class="bi bi-building"></i> Amazon</p>
+                                <p class="mb-2 text-muted"><i class="bi bi-geo-alt-fill"></i> Bangalore, India</p>
+                                <span class="badge bg-info text-dark">Part Time</span>
+                                <span class="badge bg-secondary">On-site</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h6 class="text-primary fw-bold">$1,800 / Month</h6>
+                                <button class="btn btn-primary btn-sm mt-2"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job 8 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="Engineering"
+                     data-location="Germany"
+                     data-type="Full Time">
+                    <div class="card-body">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-secondary text-white rounded-circle d-flex justify-content-center align-items-center mx-auto"
+                                     style="width:70px;height:70px;">
+                                    <i class="bi bi-gear fs-3"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h5 class="fw-bold job-title">Mechanical Engineer</h5>
+                                <p class="mb-1 text-muted"><i class="bi bi-building"></i> Siemens</p>
+                                <p class="mb-2 text-muted"><i class="bi bi-geo-alt-fill"></i> Munich, Germany</p>
+                                <span class="badge bg-primary">Full Time</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h6 class="text-primary fw-bold">€4,100 / Month</h6>
+                                <button class="btn btn-primary btn-sm mt-2"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job 9 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="IT & Software"
+                     data-location="Canada"
+                     data-type="Full Time Remote">
+                    <div class="card-body">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-primary text-white rounded-circle d-flex justify-content-center align-items-center mx-auto"
+                                     style="width:70px;height:70px;">
+                                    <i class="bi bi-code-slash fs-3"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h5 class="fw-bold job-title">Backend Developer</h5>
+                                <p class="mb-1 text-muted"><i class="bi bi-building"></i> Shopify</p>
+                                <p class="mb-2 text-muted"><i class="bi bi-geo-alt-fill"></i> Toronto, Canada</p>
+                                <span class="badge bg-primary">Full Time</span>
+                                <span class="badge bg-success">Remote</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h6 class="text-primary fw-bold">$5,000 / Month</h6>
+                                <button class="btn btn-primary btn-sm mt-2"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job 10 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="Sales & Marketing"
+                     data-location="UAE"
+                     data-type="Full Time">
+                    <div class="card-body">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-warning text-dark rounded-circle d-flex justify-content-center align-items-center mx-auto"
+                                     style="width:70px;height:70px;">
+                                    <i class="bi bi-megaphone fs-3"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h5 class="fw-bold job-title">Sales & Marketing Executive</h5>
+                                <p class="mb-1 text-muted"><i class="bi bi-building"></i> Emirates Group</p>
+                                <p class="mb-2 text-muted"><i class="bi bi-geo-alt-fill"></i> Abu Dhabi, UAE</p>
+                                <span class="badge bg-primary">Full Time</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h6 class="text-primary fw-bold">$3,200 / Month</h6>
+                                <button class="btn btn-primary btn-sm mt-2"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job 11 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="Engineering"
+                     data-location="UAE"
+                     data-type="Full Time">
+                    <div class="card-body">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-secondary text-white rounded-circle d-flex justify-content-center align-items-center mx-auto"
+                                     style="width:70px;height:70px;">
+                                    <i class="bi bi-lightning fs-3"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h5 class="fw-bold job-title">Electrical Engineer</h5>
+                                <p class="mb-1 text-muted"><i class="bi bi-building"></i> ADNOC</p>
+                                <p class="mb-2 text-muted"><i class="bi bi-geo-alt-fill"></i> Abu Dhabi, UAE</p>
+                                <span class="badge bg-primary">Full Time</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h6 class="text-primary fw-bold">$4,000 / Month</h6>
+                                <button class="btn btn-primary btn-sm mt-2"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job 12 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="Healthcare"
+                     data-location="USA"
+                     data-type="Full Time">
+                    <div class="card-body">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-success text-white rounded-circle d-flex justify-content-center align-items-center mx-auto"
+                                     style="width:70px;height:70px;">
+                                    <i class="bi bi-heart-pulse fs-3"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h5 class="fw-bold job-title">Registered Nurse</h5>
+                                <p class="mb-1 text-muted"><i class="bi bi-building"></i> Mount Sinai Hospital</p>
+                                <p class="mb-2 text-muted"><i class="bi bi-geo-alt-fill"></i> New York, USA</p>
+                                <span class="badge bg-primary">Full Time</span>
+                                <span class="badge bg-warning text-dark">Urgent</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h6 class="text-primary fw-bold">$4,800 / Month</h6>
+                                <button class="btn btn-primary btn-sm mt-2"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job 13 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="IT & Software"
+                     data-location="India"
+                     data-type="Full Time Remote">
+                    <div class="card-body">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-primary text-white rounded-circle d-flex justify-content-center align-items-center mx-auto"
+                                     style="width:70px;height:70px;">
+                                    <i class="bi bi-code-slash fs-3"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h5 class="fw-bold job-title">Full Stack Developer</h5>
+                                <p class="mb-1 text-muted"><i class="bi bi-building"></i> Infosys</p>
+                                <p class="mb-2 text-muted"><i class="bi bi-geo-alt-fill"></i> Bangalore, India</p>
+                                <span class="badge bg-primary">Full Time</span>
+                                <span class="badge bg-success">Remote</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h6 class="text-primary fw-bold">$2,500 / Month</h6>
+                                <button class="btn btn-primary btn-sm mt-2"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job 14 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="Education"
+                     data-location="England"
+                     data-type="Full Time">
+                    <div class="card-body">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-info text-white rounded-circle d-flex justify-content-center align-items-center mx-auto"
+                                     style="width:70px;height:70px;">
+                                    <i class="bi bi-book fs-3"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h5 class="fw-bold job-title">English Teacher</h5>
+                                <p class="mb-1 text-muted"><i class="bi bi-building"></i> British Council</p>
+                                <p class="mb-2 text-muted"><i class="bi bi-geo-alt-fill"></i> London, England</p>
+                                <span class="badge bg-primary">Full Time</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h6 class="text-primary fw-bold">£2,800 / Month</h6>
+                                <button class="btn btn-primary btn-sm mt-2"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job 15 -->
+            <div class="col-12">
+                <div class="card border-0 shadow rounded-4 job-card"
+                     data-category="Finance"
+                     data-location="India"
+                     data-type="Full Time">
+                    <div class="card-body">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                                <div class="bg-warning text-dark rounded-circle d-flex justify-content-center align-items-center mx-auto"
+                                     style="width:70px;height:70px;">
+                                    <i class="bi bi-cash-stack fs-3"></i>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <h5 class="fw-bold job-title">Accountant</h5>
+                                <p class="mb-1 text-muted"><i class="bi bi-building"></i> Deloitte</p>
+                                <p class="mb-2 text-muted"><i class="bi bi-geo-alt-fill"></i> Mumbai, India</p>
+                                <span class="badge bg-primary">Full Time</span>
+                            </div>
+                            <div class="col-lg-3 text-lg-end mt-3 mt-lg-0">
+                                <h6 class="text-primary fw-bold">$2,200 / Month</h6>
+                                <button class="btn btn-primary btn-sm mt-2"
+                                        onclick="window.location.href='Contact_us.html'">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- No Results Message -->
+        <div id="noResults" class="text-center py-5" style="display: none;">
+            <i class="bi bi-search display-4 text-muted"></i>
+            <h4 class="mt-3 text-muted">No jobs found</h4>
+            <p class="text-muted">Try changing your search or filters.</p>
+        </div>
+
+        <!-- Results Count -->
+        <div class="text-center mt-5">
+            <p class="text-muted mb-0">Showing <span id="visibleCount">15</span> jobs</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bellmy-footer text-white pt-5 pb-3 bg-dark">
+    <div class="container">
+        <div class="row g-4">
+
+            <!-- Company Info -->
+            <div class="col-lg-4">
+                <h3 class="fw-bold text-primary mb-3">BELLMY</h3>
+                <p class="text-light">
+                    Connecting talented professionals with top employers worldwide.
+                    Find your dream job faster with Bellmy.
+                </p>
+                <div class="d-flex gap-3 mt-4">
+                    <a href="#" class="text-white fs-4"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="bi bi-twitter-x"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-6">
+                <h5 class="fw-bold mb-3">Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+                    <li class="mb-2"><a href="Job.html" class="text-light text-decoration-none">Jobs</a></li>
+                    <li class="mb-2"><a href="Categories.html" class="text-light text-decoration-none">Categories</a></li>
+                    <li class="mb-2"><a href="Contact_us.html" class="text-light text-decoration-none">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold mb-3">Contact Us</h5>
+                <p><i class="bi bi-geo-alt-fill me-2"></i>India</p>
+                <p><i class="bi bi-envelope-fill me-2"></i>bellmybellmy6@gmail.com</p>
+                <p><i class="bi bi-telephone-fill me-2"></i>+91 6284 741 385</p>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="col-lg-3">
+                <h5 class="fw-bold mb-3">Newsletter</h5>
+                <p class="text-light">Get the latest jobs directly in your inbox.</p>
+                <form action="https://formspree.io/f/xdenalbl" method="POST">
+                    <div class="input-group">
+                        <input type="email" name="email" class="form-control" placeholder="Email Address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </div>
+                    <input type="hidden" name="_subject" value="New Newsletter Subscription - Bellmy">
+                </form>
+            </div>
+        </div>
+
+        <hr class="border-secondary my-4">
+
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="mb-0 text-light">© 2026 Bellmy IT Solutions. All Rights Reserved.</p>
+            </div>
+            <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                <a href="#" class="text-light text-decoration-none">Terms & Conditions</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- ================= SEARCH & FILTER SCRIPT ================= -->
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+    const searchInput    = document.getElementById('jobSearch');
+    const categorySelect = document.getElementById('categoryFilter');
+    const locationSelect = document.getElementById('locationFilter');
+    const filterButtons  = document.querySelectorAll('.filter-btn');
+    const jobCards       = document.querySelectorAll('.job-card');
+    const visibleCountEl = document.getElementById('visibleCount');
+    const noResults      = document.getElementById('noResults');
+
+    let activeType = 'All Jobs';
+
+    function filterJobs() {
+        const searchTerm = searchInput.value.trim().toLowerCase();
+        const category   = categorySelect.value;
+        const location   = locationSelect.value;
+        let visible = 0;
+
+        jobCards.forEach(card => {
+            const text     = card.textContent.toLowerCase();
+            const cat      = card.dataset.category || '';
+            const loc      = card.dataset.location || '';
+            const type     = card.dataset.type || '';
+
+            const matchSearch   = !searchTerm || text.includes(searchTerm);
+            const matchCategory = category === 'All Categories' || cat === category;
+            const matchLocation = location === 'Location' || loc === location;
+            const matchType     = activeType === 'All Jobs' || type.toLowerCase().includes(activeType.toLowerCase());
+
+            if (matchSearch && matchCategory && matchLocation && matchType) {
+                card.closest('.col-12').style.display = '';
+                visible++;
+            } else {
+                card.closest('.col-12').style.display = 'none';
+            }
+        });
+
+        // Update count
+        if (visibleCountEl) visibleCountEl.textContent = visible;
+
+        // Show/hide "No results" message
+        if (noResults) {
+            noResults.style.display = visible === 0 ? 'block' : 'none';
+        }
+    }
+
+    // Live search
+    searchInput.addEventListener('input', filterJobs);
+    categorySelect.addEventListener('change', filterJobs);
+    locationSelect.addEventListener('change', filterJobs);
+
+    // Job type buttons
+    filterButtons.forEach(btn => {
+        btn.addEventListener('click', function () {
+            filterButtons.forEach(b => {
+                b.classList.remove('btn-primary');
+                b.classList.add('btn-outline-primary');
+            });
+            this.classList.remove('btn-outline-primary');
+            this.classList.add('btn-primary');
+
+            activeType = this.dataset.type;
+            filterJobs();
+        });
+    });
+
+    // Search button
+    document.getElementById('searchBtn').addEventListener('click', filterJobs);
+
+    // Initial filter
+    filterJobs();
+});
+</script>
+
+</body>
+</html>

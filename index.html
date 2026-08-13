@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Bellmy</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="Logo Bellmy.png" alt="Bellmy Logo" width="50" height="50" class="me-2">
+                <span class="fw-bold fs-2 text-primary">BELLMY</span>
+            </a>
+
+            <button class="navbar-toggler border-0 shadow-none" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item me-3">
+                        <a class="nav-link text-dark fw-semibold" href="Job.html">Jobs</a>
+                    </li>
+                    <li class="nav-item me-3">
+                        <a class="nav-link text-dark fw-semibold" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item me-3">
+                        <a class="nav-link text-dark fw-semibold" href="Contact_us.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sign Up Section -->
+    <section class="py-5 bg-light" style="min-height: 85vh;">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-7 col-lg-5">
+
+                    <div class="card border-0 shadow rounded-4 p-4 p-md-5">
+
+                        <div class="text-center mb-4">
+                            <h2 class="fw-bold text-primary">Create Account</h2>
+                            <p class="text-muted">Join Bellmy and start applying for jobs today</p>
+                        </div>
+
+                        <!-- Alert Box for Success / Error Messages -->
+                        <div id="alertBox" class="alert d-none" role="alert"></div>
+
+                        <!-- Sign Up Form -->
+                        <form id="signUpForm">
+
+                            <!-- Full Name -->
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Full Name</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-white"><i class="bi bi-person"></i></span>
+                                    <input type="text" id="fullName" class="form-control" placeholder="Enter your full name" required>
+                                </div>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Email Address</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-white"><i class="bi bi-envelope"></i></span>
+                                    <input type="email" id="email" class="form-control" placeholder="example@email.com" required>
+                                </div>
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Phone Number</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-white"><i class="bi bi-telephone"></i></span>
+                                    <input type="tel" id="phone" class="form-control" placeholder="+231 77 000 0000" required>
+                                </div>
+                            </div>
+
+                            <!-- Password -->
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Password</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-white"><i class="bi bi-lock"></i></span>
+                                    <input type="password" id="password" class="form-control" placeholder="Create a password" required minlength="6">
+                                </div>
+                            </div>
+
+                            <!-- Confirm Password -->
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Confirm Password</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-white"><i class="bi bi-lock-fill"></i></span>
+                                    <input type="password" id="confirmPassword" class="form-control" placeholder="Confirm your password" required minlength="6">
+                                </div>
+                            </div>
+
+                            <!-- Job Interest (Optional) -->
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">What kind of job are you looking for? (Optional)</label>
+                                <select id="jobInterest" class="form-select">
+                                    <option value="" selected>Select category</option>
+                                    <option value="IT & Software">IT & Software</option>
+                                    <option value="Healthcare">Healthcare</option>
+                                    <option value="Education">Education</option>
+                                    <option value="Engineering">Engineering</option>
+                                    <option value="Customer Support">Customer Support</option>
+                                    <option value="Sales & Marketing">Sales & Marketing</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+
+                            <!-- Terms -->
+                            <div class="mb-4 form-check">
+                                <input type="checkbox" class="form-check-input" id="terms" required>
+                                <label class="form-check-label" for="terms">
+                                    I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a>
+                                </label>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <div class="d-grid mb-3">
+                                <button type="submit" id="submitBtn" class="btn btn-primary btn-lg">
+                                    <i class="bi bi-person-plus me-2"></i> Create Account
+                                </button>
+                            </div>
+
+                            <p class="text-center text-muted mb-0">
+                                Already have an account? 
+                                <a href="login.html" class="text-primary fw-semibold">Login</a>
+                            </p>
+
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-0">© 2026 Bellmy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Firebase SDK Logic -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+        import { getAuth, createUserWithEmailAndPassword, updateProfile } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
+
+        // Your Updated Firebase Configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyDGT1KTQ24GgKAL7DDAgaqRgJMK80_Ngho",
+            authDomain: "bellmy-8eabd.firebaseapp.com",
+            projectId: "bellmy-8eabd",
+            storageBucket: "bellmy-8eabd.firebasestorage.app",
+            messagingSenderId: "559347730923",
+            appId: "1:559347730923:web:e4546f562db8e53093b1ae",
+            measurementId: "G-TWMFFRVMRL"
+        };
+
+        // Initialize Firebase & Auth
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+
+        // UI Helpers
+        const signUpForm = document.getElementById('signUpForm');
+        const alertBox = document.getElementById('alertBox');
+        const submitBtn = document.getElementById('submitBtn');
+
+        function showAlert(message, type = 'danger') {
+            alertBox.className = `alert alert-${type}`;
+            alertBox.textContent = message;
+            alertBox.classList.remove('d-none');
+        }
+
+        // Handle Form Submission
+        signUpForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const fullName = document.getElementById('fullName').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+
+            // Password Validation
+            if (password !== confirmPassword) {
+                showAlert('Passwords do not match. Please try again.', 'danger');
+                return;
+            }
+
+            // Disable button during network request
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = `<span class="spinner-border spinner-border-sm me-2"></span> Creating account...`;
+
+            try {
+                // 1. Create User in Firebase Auth
+                const userCredential = await createUserWithEmailAndPassword(auth, email, password);
+                const user = userCredential.user;
+
+                // 2. Save Full Name to Firebase Profile
+                await updateProfile(user, {
+                    displayName: fullName
+                });
+
+                showAlert('Account created successfully! Redirecting to login...', 'success');
+
+                // 3. Redirect to Login Page after 1.5 seconds
+                setTimeout(() => {
+                    window.location.href = 'index.html';
+                }, 1500);
+
+            } catch (error) {
+                console.error("Sign-up Error:", error.code, error.message);
+                
+                // User-friendly error messages
+                let errorMsg = 'Failed to create account.';
+                if (error.code === 'auth/email-already-in-use') {
+                    errorMsg = 'This email address is already in use.';
+                } else if (error.code === 'auth/weak-password') {
+                    errorMsg = 'Password should be at least 6 characters long.';
+                } else if (error.code === 'auth/invalid-email') {
+                    errorMsg = 'Please enter a valid email address.';
+                } else if (error.code === 'auth/operation-not-allowed') {
+                    errorMsg = 'Email/Password sign-in is not enabled in your Firebase Console.';
+                }
+
+                showAlert(errorMsg, 'danger');
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = `<i class="bi bi-person-plus me-2"></i> Create Account`;
+            }
+        });
+    </script>
+</body>
+</html>
